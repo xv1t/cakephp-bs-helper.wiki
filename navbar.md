@@ -27,3 +27,4 @@ Contextual types:
 3. `panel-warning`
 4. `panel-danger`
 5. `panel-succes`
+6. `panel-primary`
