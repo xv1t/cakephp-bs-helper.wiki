@@ -9,6 +9,6 @@
 
 ## Elements of navbar
 1. nav
-2. form
-3. text
-4. button
+2. [Form](http://getbootstrap.com/components/#navbar-forms)
+3. [Text](http://getbootstrap.com/components/#navbar-text)
+4. [Button](http://getbootstrap.com/components/#navbar-buttons)
