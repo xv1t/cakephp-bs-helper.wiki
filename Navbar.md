@@ -17,9 +17,15 @@
 $this->Bs3->navbar([
   "elements" => [
      "brand" => "Brand text",
+     "brand" => [
+       "text" => "Brand text",
+       "image" => "image-logo.png"
+     ],
      "nav/left" => [
         "Action1" => "http://...",
-        "Action21/active" => "http://...",
+        "-", //separator,
+        "separator",
+        "-------", //separator
         "Action1/disabled" => "http://...",
         "Action2" => [
            "href" => "http://",
