@@ -36,7 +36,8 @@ $this->Bs3->navbar([
         ]
      ],
      "text/left" => "",
-     "form/right" => ""
+     "form/right" => "",
+     "button/left" => "Button1"
   ]
 ]);
 ```
