@@ -16,8 +16,10 @@
 # Panel
 ## Elements
 1. `panel-heading`
-2. `panel-body`
-3. `panel-footer`
+2. `table`, `list-group`
+3. `panel-body`
+4. `table`, `list-group`
+5. `panel-footer`
 
 Contextual types: 
 1. `panel-default`
