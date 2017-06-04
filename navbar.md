@@ -12,3 +12,16 @@
 2. [Form](http://getbootstrap.com/components/#navbar-forms)
 3. [Text](http://getbootstrap.com/components/#navbar-text)
 4. [Button](http://getbootstrap.com/components/#navbar-buttons)
+
+# Panel
+## Elements
+1. `panel-heading`
+2. `panel-body`
+3. `panel-footer`
+
+Contextual types: 
+1. `panel-default`
+2. `panel-info`
+3. `panel-warning`
+4. `panel-danger`
+5. `panel-succes`
