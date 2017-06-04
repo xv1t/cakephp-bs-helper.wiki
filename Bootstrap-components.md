@@ -16,6 +16,28 @@
 3. [Text](http://getbootstrap.com/components/#navbar-text)
 4. [Button](http://getbootstrap.com/components/#navbar-buttons)
 
+```php
+$this->Bs3->navbar([
+  "elements" => [
+     "brand" => "Brand text",
+     "nav/left" => [
+        "Action1" => "http://...",
+        "Action21/active" => "http://...",
+        "Action1/disabled" => "http://...",
+        "Action2" => [
+           "href" => "http://",
+           "onclick" => "alert(true); return false",
+           "class" => [
+              "disabled"
+           ]
+        ]
+     ],
+     "text/left" => "",
+     "form/right" => ""
+  ]
+]);
+```
+
 # Panel
 ## Elements
 1. `panel-heading` / `panel-title`
