@@ -1,4 +1,29 @@
 # Panel
+Simple panel, default
+```php
+echo $this->bs->panel([
+  "heading" => "Title",
+  "body" => "This is body text",
+  "footer" => "Footera"
+]);
+```
+Has output:
+```html
+<div class="panel panel-default">
+  <div class="panel-heading">Title</div>
+  <div class="panel-body"></div>
+  <div class="panel-footer">Footera</div>
+</div>
+```
+```php
+echo $this->bs->panel_success([
+  "heading" => "Title",
+  "body" => "This is body text",
+  "footer" => "Footera"
+]);
+```
+
+
 ## Elements
 1. `panel-heading` / `panel-title`
 2. `table`, `list-group`
