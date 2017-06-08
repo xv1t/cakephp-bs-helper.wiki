@@ -39,10 +39,11 @@ But you can set custom header text:
 All fields logically grouped by the fieldsets. For example
 ```
 $fields = [
-"Post.header", 
-"Post.author", 
-"Post.date", 
-"Post.approved", 
-"Post.post_type_id", ];
+  "Post.header", 
+  "Post.author", 
+  "Post.date", 
+  "Post.approved", 
+  "Post.post_type_id", ];
 ```
+Group it
 ## Button
