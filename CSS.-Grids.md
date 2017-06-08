@@ -33,8 +33,71 @@ $elements = [
     "pull" => [
          "lg" => 4
     ]
-  ]
+  ], //end of first element ======================
+  [
+    "content" => "col1",
+
+    //custom sizes for this cell, optional
+    "lg" =>  5, //make class: col-lg-5
+    "md" =>  3, //make class: col-md-3
+    "sm" =>  6, //make class: col-sm-3
+    "xs" => 12, //make class: col-xs-3
+
+    //offset for other device, optional
+    "offset" => [  
+        "lg" => 2, //make class: col-lg-offset-3
+        "md" => 6, //make class: col-md-offset-3
+        "sm" => 3, //make class: col-sm-offset-3
+    ]
+    
+    // ordering
+    "push" => [
+        "lg" => 3
+    ],
+    "pull" => [
+         "lg" => 4
+    ]
+  ], //end of second element =======================
+  // and more...
 ];
+```
+### Mixed elements syntax
+```php
+$elements = [
+  "col1",
+  [
+    "content" => "co2",
+    "md" => 4,
+    "offset" => [
+       "md" => 6,
+    ]
+  ],
+  "col3",
+  [
+    "content" => "col4",
+
+    //custom sizes for this cell, optional
+    "lg" =>  5, //make class: col-lg-5
+    "md" =>  3, //make class: col-md-3
+    "sm" =>  6, //make class: col-sm-3
+    "xs" => 12, //make class: col-xs-3
+
+    //offset for other device, optional
+    "offset" => [  
+        "lg" => 2, //make class: col-lg-offset-3
+        "md" => 6, //make class: col-md-offset-3
+        "sm" => 3, //make class: col-sm-offset-3
+    ]
+    
+    // ordering
+    "push" => [
+        "lg" => 3
+    ],
+    "pull" => [
+         "lg" => 4
+    ]
+  ], //end of  element ======================
+]);
 ```
 
 ## Screen Devices
