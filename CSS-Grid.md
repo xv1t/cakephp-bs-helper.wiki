@@ -42,7 +42,7 @@ Column width by any device: `lg`, `md`, `sm`, `xs`. Put device name as `key`, an
   "md" => 6
 ]
 ```
-#### Offseting
+#### [Offseting](http://getbootstrap.com/css/#grid-offsetting)
 Put key `offset`, for array of pair values for all, or any devices
 ```php
 [
@@ -52,7 +52,7 @@ Put key `offset`, for array of pair values for all, or any devices
   ]
 ]
 ```
-#### Ordering
+#### [Ordering](http://getbootstrap.com/css/#grid-column-ordering)
 ```php
 [
   "push" => [
@@ -65,7 +65,7 @@ Put key `offset`, for array of pair values for all, or any devices
   ]
 ]
 ```
-#### Reseting row
+#### (Responsive Resets)[http://getbootstrap.com/css/#grid-responsive-resets]
 Key `clearfix` with array of list your need devices
 ```php
 [
