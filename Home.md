@@ -12,8 +12,8 @@ Before, recommended to understand CakePHP and Bootstrap CSS
 Put `bsHelper.php` into your project `View/Helper` dir
 
 # Example use
-In your view `.ctp` file put, use `bs` alias with `$this` word
+In your view `.ctp` file put, use `bs` alias with `$this` word, for example
 ```php
 <?php
-
+  echo $this->bs->btn("Button1");
 ```
