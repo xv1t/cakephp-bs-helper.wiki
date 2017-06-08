@@ -1,7 +1,8 @@
-## Screen Devices
+Main link: http://getbootstrap.com/css/#grid
+# Screen Devices
 [Diveces](http://getbootstrap.com/css/#grid-options): `lg`, `md`, `sm`, `xs`
 
-## Default options for devices
+# Default options for devices
 Default col counts for devices:
 
 Device | cols count | col size
@@ -11,11 +12,11 @@ md     |3           | 4
 sm     |2           | 6
 xs     |1           | 12
 
-## Syntax
+# Syntax
 ```php
 $this->bs->row($elements = [], $options = []);
 ```
-### elements
+## elements
 `array` of elements.
 ```php
 //strings
@@ -77,7 +78,7 @@ $elements = [
   // and more...
 ];
 ```
-### Mixed elements syntax
+## Mixed elements syntax
 ```php
 $elements = [
   "col1",
@@ -115,7 +116,7 @@ $elements = [
   ], //end of  element ======================
 ]);
 ```
-### options
+## options
 **options** - is optional
 ```php
 $options => [
