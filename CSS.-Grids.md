@@ -1,3 +1,16 @@
+## Screen Devices
+[Diveces](http://getbootstrap.com/css/#grid-options): `lg`, `md`, `sm`, `xs`
+
+## Default options for devices
+Default col counts for devices:
+
+Device | cols count | col size
+-------|------------|--------
+lg     |4           | 3
+md     |3           | 4
+sm     |2           | 6
+xs     |1           | 12
+
 ## Syntax
 ```php
 $this->bs->row($elements = [], $options = []);
@@ -18,6 +31,9 @@ $elements = [
     "md" =>  3, //make class: col-md-3
     "sm" =>  6, //make class: col-sm-3
     "xs" => 12, //make class: col-xs-3
+
+    //reseting row, by this cell
+    "clearfix" => [ "lg", "md" ], // custom list for any device    
 
     //offset for other device, optional
     "offset" => [  
@@ -99,20 +115,18 @@ $elements = [
   ], //end of  element ======================
 ]);
 ```
-
-## Screen Devices
-[Diveces](http://getbootstrap.com/css/#grid-options): `lg`, `md`, `sm`, `xs`
-
-## Default options for devices
-Default col counts for devices:
-
-Device | cols count | col size
--------|------------|--------
-lg     |4           | 3
-md     |3           | 4
-sm     |2           | 6
-xs     |1           | 12
-
+### options
+**options** - is optional
+```php
+$options => [
+  //custom col count for any device, optionl
+  "lg" => 4, // Calculating size 12/4 = 3,  optional, default 4
+  "md" => 3, // Calculating size 12/3 = 4,  optional, default 3
+  "sm" => 2, // Calculating size 12/2 = 6,  optional, default 2
+  "xs" => 1  // Calculating size 12/1 = 12, optional, default 1
+];
+```
+# Grid examples
 ## Simple quick columns
 ```php
 echo $this->bs->row(
@@ -134,6 +148,20 @@ Html
 ```php
 echo $this->bs->row(
   ["col1", "col2", "col3", "col4", "col5", "col6"], 
-  []
+  [
+     "lg" => 2,
+     "md" => 6
+  ]
 );
+```
+html
+```html
+<div class="row">
+  <div class="col-lg-6 col-md-2 col-sm-6 col-xs-12">col1</div>
+  <div class="col-lg-6 col-md-2 col-sm-6 col-xs-12">col2</div>
+  <div class="col-lg-6 col-md-2 col-sm-6 col-xs-12">col3</div>
+  <div class="col-lg-6 col-md-2 col-sm-6 col-xs-12">col4</div>
+  <div class="col-lg-6 col-md-2 col-sm-6 col-xs-12">col5</div>
+  <div class="col-lg-6 col-md-2 col-sm-6 col-xs-12">col6</div>
+</div>
 ```
