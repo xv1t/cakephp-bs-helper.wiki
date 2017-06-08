@@ -52,12 +52,12 @@ echo $this->bs->table([
 ```
 HTML
 ```html
-<table>
+<table modelName="Post" primaryKey="Post.id" class="table">
   <thead>
     <tr>
-      <th>Title</th>
-      <th>Author</th>
-      <th>Created</th>
+      <th data-fieldname="Post.title" data-type="string">Title</th>
+      <th data-fieldname="Post.author" data-type="string">Author</th>
+      <th data-fieldname="Post.created" data-type="datetime">Created</th>
     </tr>
   </thead>
   <tbody>
