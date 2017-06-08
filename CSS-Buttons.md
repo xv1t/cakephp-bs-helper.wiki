@@ -15,7 +15,14 @@ Tags used: `button`, `a`, `input`
 $this->bs->btn($options = array(), $content = "");
 
 //example
-$this->bs->btn(["primary", "lg", "onclick" => "alert(123)", "id" => "btn1"], "Button1")
+$this->bs->btn(
+  [
+    "primary", "lg", 
+    "onclick" => "alert(123)", 
+    "id" => "btn1"
+  ], 
+  "Button1"
+);
 
 //quick syntax
 $this->bs->btn()
