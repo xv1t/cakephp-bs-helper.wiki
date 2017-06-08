@@ -1,4 +1,4 @@
-Main link: http://getbootstrap.com/css/#grid
+Main link for understanding `Grid system`: http://getbootstrap.com/css/#grid
 # Screen Devices
 [Diveces](http://getbootstrap.com/css/#grid-options): `lg`, `md`, `sm`, `xs`
 
