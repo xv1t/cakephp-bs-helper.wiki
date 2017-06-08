@@ -92,14 +92,15 @@ For custom style `rows` or `cells` - use logic before `$data` processing, for ex
 ```php
 $data = $this->Post->find('all');
 
+//Modify custom datums by our conditions
 foreach ($data as $i => $datum){
   //Logic for change row options
   if ($datum["Post"]["done"]){
     $data[$i]["_tr"]["class"] = "success"
   }
 
-  //Logic for change cell options and content for specific table column
-  $data[$ix]["__td"]["Post.author"] = 
+  //Logic for change cell options and content for specific table column "Post.author"
+  $data[$i]["__td"]["Post.author"] = 
      $this->Html->link(
        $datum["Post"]["author"], 
        $datum["Post"]["home_page"], 
