@@ -50,3 +50,32 @@ echo $this->bs->table([
   ]
 ], $data);
 ```
+HTML
+```html
+<table>
+  <thead>
+    <tr>
+      <th>Title</th>
+      <th>Author</th>
+      <th>Created</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr data-id="1">
+      <td>Post test 1</td>
+      <td>And. Voron</td>
+      <td>2017-09-01 13:23:09</td>
+   </tr>
+    <tr data-id="2">
+      <td>Post test 2</td>
+      <td>And. Voron</td>
+      <td>2017-09-01 14:23:09</td>
+   </tr>
+    <tr data-id="3">
+      <td>Post test 3</td>
+      <td>Selm. Nagel</td>
+      <td>2017-09-01 16:23:09</td>
+   </tr>
+  </tbody>
+</table>
+```
