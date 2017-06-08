@@ -56,7 +56,9 @@ Also btn_submit
   $this->bs->btn_submit_primary_lg_active("Button1");
 ```
 ## Custom tag
-Custom set `tag`. Insert in to main `options` a one word from: `button`, `a` or `input`
+Custom set `tag`. Insert in to main `options` a one word from: `button`, `a` or `input`.
+
+Default is `button`
 ```php
   $this->btn(["a", "primary", "href" => "http://link.go"], "Click me");
 ```
