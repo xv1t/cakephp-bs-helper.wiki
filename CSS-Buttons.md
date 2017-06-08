@@ -9,6 +9,7 @@ Additional classes: `active`, `disabled`
 # Tag of button
 Tags used: `button`, `a`, `input`
 
+
 # Syntax
 ```php
 //Regular syntax
@@ -53,4 +54,9 @@ HTML
 Also btn_submit
 ```php
   $this->bs->btn_submit_primary_lg_active("Button1");
+```
+## Custom tag
+Custom set `tag`. Insert in to main `options` a one word from: `button`, `a` or `input`
+```php
+  $this->btn(["a", "primary", "href" => "http://link.go"], "Click me");
 ```
