@@ -10,14 +10,29 @@ Additional classes: `active`, `disabled`
 Tags used: `button`, `a`, `input`
 
 # Syntax
+```php
+//Regular syntax
+$this->bs->btn($options = array(), $content = "");
+
+//example
+$this->bs->btn(["primary", "lg", "onclick" => "alert(123)", "id" => "btn1"], "Button1")
+
+//quick syntax
+$this->bs->btn()
+```
+
 Minimal
 ```php
   $this->btn("Button");
 ```
+HTML
+```html
+<button class="btn btn-default" type="button">Button1</button>
+```
 # Magic syntax
 After the method `btn` you can add a any contextual words, for example
 ```php
-  $this->bs->btn_primary_lg_acive("Button1");
+  $this->bs->btn_primary_lg_active("Button1");
 ```
 HTML
 ```html
