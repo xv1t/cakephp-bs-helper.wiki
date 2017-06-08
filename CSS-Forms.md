@@ -35,9 +35,24 @@ But you can set custom header text:
   "header" => "<h1>Header of form <small>description</small></h1>"
 ]
 ```
-## Fieldsets
-All fields logically grouped by the fieldsets. For example
+## Fields
+```php
+[
+  "fields" => [
+    "Post.header", 
+    "Post.author", 
+    "Post.date", 
+    "Post.approved", 
+    "Post.post_type_id"
+  ]
+]
 ```
+This simple construction make all `input` into `row` elements
+
+## Fieldsets
+This construction is a grouped field lists impose under the `row` collection.
+For example, we are have a fields:
+```php
 $fields = [
   "Post.header", 
   "Post.author", 
@@ -45,5 +60,79 @@ $fields = [
   "Post.approved", 
   "Post.post_type_id", ];
 ```
-Group it
+Group it by fieldsets
+```php
+[
+  "fieldset" => [
+     [
+       "legend" => "Fields group",
+       "fields" => [
+         "Post.header", 
+         "Post.author", 
+         "Post.date",        
+       ],
+       "row" => [ //options for row
+         "md" => 2, //set the columns count 2 for this fieldset
+       ]
+     ],
+     [
+       "legend" => "Other fields",
+       "fields" => [
+         "Post.approved", 
+         "Post.post_type_id"
+       ]
+     ] 
+   ]; //end of fieldsets
+]
+```
+### Legend
+For generating individual `<legend>` title for fieldset. Optional
+```php
+[
+  "legend" => "Group of fields"
+]
+```
+### Fields
+Array of fields by mask `Modelname.field`.
+
+Simple list of fields
+```php
+[
+  "fields" => [
+    "Post.header", 
+    "Post.author", 
+    "Post.date", 
+    "Post.approved", 
+    "Post.post_type_id"
+  ]
+]
+```
+Advanced field options. You can type any valid options for the standart `Form::input()` method
+```php
+[
+  "fields" => [
+    "Post.header" => [
+      "onchange" => "change_trigger()",
+      "placeholder" => "Post header"
+    ], 
+    "Post.author" => [
+      "class" => "text-danger"
+    ], 
+    "Post.date", 
+    "Post.approved", 
+    "Post.post_type_id"
+  ]
+]
+```
+### Row options
+For the custom `row` options add a key `row` and options (column count) for the method `bs::row()`
+```php
+[
+  "row" => [
+    "md" => 6
+  ]
+]
+```
+
+
 ## Button
