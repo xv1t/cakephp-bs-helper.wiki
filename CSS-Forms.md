@@ -93,7 +93,7 @@ For generating individual `<legend>` title for fieldset. Optional
 ]
 ```
 ### Fields
-Array of fields by mask `Modelname.field`.
+Array of fields by mask `Modelname.field`, or `field` of the current model.
 
 Simple list of fields
 ```php
@@ -124,6 +124,21 @@ Advanced field options. You can type any valid options for the standart `Form::i
   ]
 ]
 ```
+Fields of the current form model `Post`
+```php
+[
+  "fields" => [
+    "header", 
+    "author", 
+    "Post.date", 
+    "approved", 
+    "post_type_id"
+  ]
+]
+```
+But fields of other model, you must type a full field name with model, for example in the form for model `Post`,
+set then field `Author.name`
+
 ### Row options
 For the custom `row` options add a key `row` and options (column count) for the method `bs::row()`
 ```php
@@ -133,6 +148,17 @@ For the custom `row` options add a key `row` and options (column count) for the 
   ]
 ]
 ```
-
-
 ## Button
+Button options is the `btn` key in the options array, not required = optional;
+If the button not given, `bs::form()` generated standart submit button in the tag `input`;
+```php
+[
+  "btn" => "Submit, please"
+]
+```
+
+```php
+[
+  "btn" => $this->btn_submit_primary("Click me")
+]
+```
