@@ -1,4 +1,4 @@
-# Bootstrap CSS Helper for CakePHP
+# Bootstrap CSS Helper for CakePHP 2
 
 Tested Bootstrap CSS Version: [3.3.7](http://getbootstrap.com/)
 
