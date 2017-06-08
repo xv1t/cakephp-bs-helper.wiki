@@ -95,7 +95,7 @@ $data = $this->Post->find('all');
 foreach ($data as $i => $datum){
   //Logic for change row options
   if ($datum["Post"]["done"]){
-    $data[$i][_tr]["class"] = "success"
+    $data[$i]["_tr"]["class"] = "success"
   }
 
   //Logic for change cell options and content for specific table column
