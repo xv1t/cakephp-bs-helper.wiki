@@ -165,3 +165,41 @@ html
   <div class="col-lg-6 col-md-2 col-sm-6 col-xs-12">col6</div>
 </div>
 ```
+## Custom elements
+```php
+$this->bs->row([
+    [
+        "content" => "A.B.C.D.",
+        'md' => 8,
+        'lg' => 6,
+        'offset' => [
+            //'md' => 3
+        ],
+    ],
+    "cell 1",
+    "cell V",
+    [
+        "content" => "cell B",
+        "offset" => [
+            "md" => 3
+        ]
+    ],
+    "cell 1",
+    "cell V",
+    "cell B",
+], [
+    "md" => 2
+]) 
+```
+html
+```html
+<div class="row">
+  <div class="col-lg-6 col-md-8 col-sm-6 col-xs-12">A.B.C.D.</div>
+  <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12">cell 1</div>
+  <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12">cell V</div>
+  <div class="col-lg-3 col-md-6 col-md-offset-3 col-sm-6 col-xs-12">cell B</div>
+  <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12">cell 1</div>
+  <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12">cell V</div>
+  <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12">cell B</div>
+</div>
+```
