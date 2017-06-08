@@ -160,12 +160,14 @@ $data[0]["__tr"] = [
 ]
 ```
 ### Custom cell
+Only for specific table column/field
 Examples:
 ```php
-$data[0]["__td"] = "Value is changed";
-$data[1]["__td"] = "<a href=\"goo.gl\">Go?</a>";
+$data[0]["__td"]["Post.author"] = "Value is changed"; //other string
+$data[1]["__td"]["Post.author"] = "<a href=\"goo.gl\">Go?</a>"; //added html tagged block
 
-$data[2]["__td"] = [
+//full tag options 
+$data[2]["__td"]["Post.author"] = [
   "content" => "My value",
   "class" => "info",
   "onclick" => "alert(true)"
