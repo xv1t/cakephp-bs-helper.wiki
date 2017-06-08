@@ -52,6 +52,26 @@ Put key `offset`, for array of pair values for all, or any devices
   ]
 ]
 ```
+#### Ordering
+```php
+[
+  "push" => [
+    "md" => 3,
+    "lg" => 2
+  ],
+  "pull" => [
+    "md" => 7,
+    "lg" => 5
+  ]
+]
+```
+#### Reseting row
+Key `clearfix` with array of list your need devices
+```php
+[
+  "clearfix" => ["lg", "md"]
+]
+```
 
 ### Element examples
 ```php
