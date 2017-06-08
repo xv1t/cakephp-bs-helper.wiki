@@ -138,6 +138,20 @@ Fields of the current form model `Post`
 ```
 But fields of other model, you must type a full field name with model, for example in the form for model `Post`,
 set then field `Author.name`
+### Custom field
+You can instead the fieldname type a full html code of the field, or any custom code block
+```php
+[
+  "fields" => [
+    "header", 
+    "<input type=\"text\" name=\"data[Author][name]\">", 
+    "Post.date", 
+    "<p>Custom text</p>", 
+    "post_type_id"
+  ]
+]
+```
+If the tag's symbols `<` or `>` in the field string, then you code put in the `row` as is
 
 ### Row options
 For the custom `row` options add a key `row` and options (column count) for the method `bs::row()`
@@ -156,9 +170,28 @@ If the button not given, `bs::form()` generated standart submit button in the ta
   "btn" => "Submit, please"
 ]
 ```
-
+Or insert your custom HTML code for button
 ```php
 [
   "btn" => $this->btn_submit_primary("Click me")
 ]
 ```
+Or hide button from the `form`
+```php
+[
+  "btn" => false
+]
+```
+Many buttons, put HTML code into array of string, or function generators
+```php
+[
+  "btn" => [
+    $this->btn_warning("Cancel"),
+    $this->btn_submit("Save"),
+    $this->btn("Close"),
+  ]
+]
+```
+
+Defaultly all form buttons place into `btn-group` and `pull-rigth` class;
+
