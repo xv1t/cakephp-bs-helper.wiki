@@ -152,3 +152,25 @@ HTML output, pay attention on the cells with `Author`, and `row` with id=3
   </tbody>
 </table>
 ```
+### Custom row
+Use `__tr` for each element of your `$data` array
+```php
+$data[0]["__tr"] = [
+  "class" => "danger"
+]
+```
+### Custom cell
+Examples:
+```php
+$data[0]["__td"] = "Value is changed";
+$data[1]["__td"] = "<a href=\"goo.gl\">Go?</a>";
+
+$data[2]["__td"] = [
+  "content" => "My value",
+  "class" => "info",
+  "onclick" => "alert(true)"
+];
+
+
+```
+
