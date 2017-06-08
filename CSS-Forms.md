@@ -12,3 +12,23 @@ $this->bs->form_inline("Post", $options);
 //or
 $this->bs->form_horizontal("Post", $options);
 ```
+# Options
+## Header
+Header can be: a simple string, tagged html text, or nothing.
+Header is a optional option, not required
+
+String, was be formatted in `h2`
+```php
+[
+  "header" => "Datum options"
+];
+```
+
+But you can set custom header text:
+```php
+[
+  "header" => "<h1>Header of form <small>description</small></h1>"
+]
+```
+## Fieldsets
+## Button
