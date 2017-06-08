@@ -34,7 +34,7 @@ $elements = ["col1", "col2", "col3", "col4", "col5", "col6"];
    "content" => "Its a column text"
 ]
 ```
-#### Column width
+#### [Column width](http://getbootstrap.com/css/#grid-options)
 Column width by any device: `lg`, `md`, `sm`, `xs`. Put device name as `key`, and number as a `value`
 ```php
 [
@@ -65,7 +65,7 @@ Put key `offset`, for array of pair values for all, or any devices
   ]
 ]
 ```
-#### (Responsive Resets)[http://getbootstrap.com/css/#grid-responsive-resets]
+#### [Responsive Resets](http://getbootstrap.com/css/#grid-responsive-resets)
 Key `clearfix` with array of list your need devices
 ```php
 [
