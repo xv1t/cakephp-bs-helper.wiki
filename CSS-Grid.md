@@ -19,10 +19,42 @@ $this->bs->row($elements = [], $options = []);
 ## elements
 `array` of elements.
 ```php
+//by the variables
+$this->bs->row([ $element1, $element2, $element3, $element4, ], $options = []);
+```
+
+```php
 //strings
 $elements = ["col1", "col2", "col3", "col4", "col5", "col6"];
+```
+### Element options
+#### Content
+```php
+[
+   "content" => "Its a column text"
+]
+```
+#### Column width
+Column width by any device: `lg`, `md`, `sm`, `xs`. Put device name as `key`, and number as a `value`
+```php
+[
+  "lg" => 3,
+  "md" => 6
+]
+```
+#### Offseting
+Put key `offset`, for array of pair values for all, or any devices
+```php
+[
+  "offset" => [
+     "md" => 4,
+     "lg" => 2
+  ]
+]
+```
 
-//full options
+### Element examples
+```php
 $elements = [
   [
     "content" => "col1",
