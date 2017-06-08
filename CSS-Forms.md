@@ -12,6 +12,11 @@ $this->bs->form_inline("Post", $options);
 //or
 $this->bs->form_horizontal("Post", $options);
 ```
+Or manually give contextual word in any place in the options array:
+```php
+$this->bs->form("Post", ["horizontal", /*other options*/]);
+```
+
 # Options
 ## Header
 Header can be: a simple string, tagged html text, or nothing.
@@ -31,4 +36,13 @@ But you can set custom header text:
 ]
 ```
 ## Fieldsets
+All fields logically grouped by the fieldsets. For example
+```
+$fields = [
+"Post.header", 
+"Post.author", 
+"Post.date", 
+"Post.approved", 
+"Post.post_type_id", ];
+```
 ## Button
