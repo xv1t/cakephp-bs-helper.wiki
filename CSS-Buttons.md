@@ -36,6 +36,11 @@ HTML
 ```html
 <button class="btn btn-default" type="button">Button1</button>
 ```
+## Submit button
+```php
+$this->bs->btn_submit("Submit");
+```
+Add attribute `type=submit` to the tag
 # Magic syntax
 After the method `btn` you can add a any contextual words, for example
 ```php
@@ -44,4 +49,8 @@ After the method `btn` you can add a any contextual words, for example
 HTML
 ```html
 <button class="btn btn-primary btn-lg active" type="button">Button1</button>
+```
+Also btn_submit
+```php
+  $this->bs->btn_submit_primary_lg_active("Button1");
 ```
