@@ -1,1 +1,76 @@
-ryu
+## Syntax
+```php
+$this->bs->row($elements = [], $options = []);
+```
+### elements
+`array` of elements.
+```php
+//strings
+$elements = ["col1", "col2", "col3", "col4", "col5", "col6"];
+
+//full options
+$elements = [
+  [
+    "content" => "col1",
+
+    //custom sizes for this cell, optional
+    "lg" =>  5, //make class: col-lg-5
+    "md" =>  3, //make class: col-md-3
+    "sm" =>  6, //make class: col-sm-3
+    "xs" => 12, //make class: col-xs-3
+
+    //offset for other device, optional
+    "offset" => [  
+        "lg" => 2, //make class: col-lg-offset-3
+        "md" => 6, //make class: col-md-offset-3
+        "sm" => 3, //make class: col-sm-offset-3
+    ]
+    
+    // ordering
+    "push" => [
+        "lg" => 3
+    ],
+    "pull" => [
+         "lg" => 4
+    ]
+  ]
+];
+```
+
+## Screen Devices
+[Diveces](http://getbootstrap.com/css/#grid-options): `lg`, `md`, `sm`, `xs`
+
+## Default options for devices
+Default col counts for devices:
+
+Device | cols count | col size
+-------|------------|--------
+lg     |4           | 3
+md     |3           | 4
+sm     |2           | 6
+xs     |1           | 12
+
+## Simple quick columns
+```php
+echo $this->bs->row(
+  ["col1", "col2", "col3", "col4", "col5", "col6"]
+);
+```
+Html
+```html
+<div class="row">
+  <div class="col-lg-3 col-md-4 col-sm-6 col-xs-12">col1</div>
+  <div class="col-lg-3 col-md-4 col-sm-6 col-xs-12">col2</div>
+  <div class="col-lg-3 col-md-4 col-sm-6 col-xs-12">col3</div>
+  <div class="col-lg-3 col-md-4 col-sm-6 col-xs-12">col4</div>
+  <div class="col-lg-3 col-md-4 col-sm-6 col-xs-12">col5</div>
+  <div class="col-lg-3 col-md-4 col-sm-6 col-xs-12">col6</div>
+</div>
+```
+## Custom grid sizes for all cols and cells
+```php
+echo $this->bs->row(
+  ["col1", "col2", "col3", "col4", "col5", "col6"], 
+  []
+);
+```
