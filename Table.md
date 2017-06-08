@@ -86,6 +86,16 @@ HTML
 </table>
 ```
 ## Options
+`modelName` - string, required. Class of model
+
+`primaryKey` - string, optional. Full field name, suach as: `Post.id`
+
+`fields` - array of fields elements
+
+`tfoot` - aggregate values for `tfoot` row
+
+Other options - is a standart tag options
+
 ## Data
 ## Custom of rows and cells
 For custom style `rows` or `cells` - use logic before `$data` processing, for example, in the Controller
