@@ -196,7 +196,7 @@ Mode  |comment     |Default
 `tr`    | Generate only one row code with `tr` tag. For the reload `tr` element via AJAX
 `tfoot` | Only tfoot `tr` row element. Use for AJAX
 `csv`   | Text data CSV formatted
-`config`| Return configuration array: `columns`, `options` and other settings
+`config`| Return Full configuration array: `columns`, `options` and other settings
 
 
 
