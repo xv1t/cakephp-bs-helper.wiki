@@ -189,14 +189,14 @@ Third argument in the method `bsHalper::table()`
 ]
 ```
 
-Mode  |comment     |Default
-------|------------|--------
-`html`  | Full html code with rendered and custom values, all tags | html
-`table` | Only `table` structure with values without styles, and tags in the cells. For the exporting html table in the Office Application, such as: LibreOffice, MS Office
-`tr`    | Generate only one row code with `tr` tag. For the reload `tr` element via AJAX
-`tfoot` | Only tfoot `tr` row element. Use for AJAX
-`csv`   | Text data CSV formatted
-`config`| Return Full configuration array: `columns`, `options` and other settings
+Mode  | return type | comment     |Default
+------|---------|---|--------
+`html`  | string | Full html code with rendered and custom values, all tags | html
+`table` | string | Only `table` structure with values without styles, and tags in the cells. For the exporting html table in the Office Application, such as: LibreOffice, MS Office
+`tr`    |  string |Generate only one row code with `tr` tag. For the reload `tr` element via AJAX
+`tfoot` | string | Only tfoot `tr` row element. Use for AJAX
+`csv`   |  string |Text data CSV formatted
+`config`|  array | Only return full configuration array: `columns`, `options` and other settings
 
 
 
