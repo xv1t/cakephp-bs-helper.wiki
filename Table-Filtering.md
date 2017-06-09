@@ -26,3 +26,18 @@ Condition1 `AND` Condition2 `AND` Condition3
 (Condition1 `AND` Condition2) `OR` (Condition3 `AND` Condition4)
 
 (Condition1 `OR` Condition2) `AND` (Condition3 `OR` Condition4)
+
+```
+(1 OR 2) AND (3 AND 4) AND 5
+(1OR   2)AND   (3AND     4)AND     5
+```
+
+```php
+$chain = [
+  ["1", "open", "OR" ],
+  ["2", "close", "AND"],
+  ["3", "open", "AND"],
+  ["4", "close", "AND" ],
+  ["5"]
+];
+```
