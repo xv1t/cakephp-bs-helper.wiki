@@ -2,7 +2,7 @@ Method `bs::table()` - is a simply logic for organization classic CakePHP find r
 
 # Syntax
 ```php
-$this->bs->table($options = array(), $data = array());
+$this->bs->table($options = array(), $data = array(), $advanced_options = array());
 ```
 Example for generate `data` in the controller:
 ```php
@@ -172,7 +172,18 @@ $data[2]["__td"]["Post.author"] = [
   "class" => "info",
   "onclick" => "alert(true)"
 ];
-
-
 ```
+
+## Advanced options
+Third argument in the method `bsHalper::table()`
+
+### Mode
+`mode` key in the `advanced_optins` array
+
+Mode  |comment     |Default
+------|------------|--------
+`html`  | Full html code with rendered and custom values, all tags | html
+`light` | Only `table` structure with values without styles, and tags in the cells. For the exporting html table in the Office Application, such as: LibreOffice, MS Office
+`row`   | Generate only one row code with `tr` tag. For the reload `tr` element via AJAX
+
 
