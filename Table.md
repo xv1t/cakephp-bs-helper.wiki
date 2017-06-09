@@ -182,7 +182,7 @@ $data[2]["__td"]["Post.author"] = [
 Third argument in the method `bsHalper::table()`
 
 ### Mode
-`mode` key in the `advanced_optins` array
+`mode` key in the `advanced_optins` array. Configuration type of returning result.
 ```php
 [
   "mode" => "html"
