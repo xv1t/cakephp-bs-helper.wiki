@@ -1,6 +1,6 @@
 Main link for understanding `Grid system`: http://getbootstrap.com/css/#grid
 # Screen Devices
-[Diveces](http://getbootstrap.com/css/#grid-options): `lg`, `md`, `sm`, `xs`
+[Devices](http://getbootstrap.com/css/#grid-options): `lg`, `md`, `sm`, `xs`
 
 # Default options for devices
 Default col counts for devices:
