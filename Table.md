@@ -164,7 +164,8 @@ $data[0]["__tr"] = [
 ]
 ```
 ### Custom cell
-Only for specific table column/field
+Only for specific table column/field.
+Add a key `__td` with key of fieldname, for example: `$data[$i]["__td"]["Post.author"]`
 Examples:
 ```php
 $data[0]["__td"]["Post.author"] = "Value is changed"; //other string
