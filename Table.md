@@ -2,7 +2,11 @@ Method `bs::table()` - is a simply logic for organization classic CakePHP find r
 
 # Syntax
 ```php
-$this->bs->table($options = array(), $data = array(), $advanced_options = array());
+$this->bs->table(
+     $options = array(), 
+     $data = array(), 
+     $advanced_options = array() //optional
+  );
 ```
 Example for generate `data` in the controller:
 ```php
