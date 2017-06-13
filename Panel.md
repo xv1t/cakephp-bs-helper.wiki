@@ -9,8 +9,50 @@ $this->bs->panel(array $options = [], string $content);
 # Options
 ```php
 $options = [
-  "heading"
+  "heading" => [
+    "title" => "Title",
+    "toolbar" => "...",
+  ],
+  "body_before" => "",
+  "body" => "",
+  "body_after"  => ""
+  "footer" => ""
 ];
+```
+## Heading
+Quick set of heading
+```php
+[
+  "heading" => "Title of panel"
+]
+```
+Full options for heading
+```php
+[ 
+  "heading" => [
+    "title" => "Title",
+    "toolbar" => "...",
+  ]
+]
+```
+`toolbar` - is a string collection of group buttons, for example:
+```php
+[
+  "heading" => [
+    "title" = "Title of panel",
+    "toolbar" => [
+        $this->bs->btn_group([ 
+          $this->bs->btn("Button1"), 
+          $this->bs->btn_primary("Button2") 
+        ]),
+        $this->bs->btn_group([ 
+          $this->bs->btn_danger( [
+            $this->bs->btn( $this->bs->icontext("Button3", "fa-star") ), 
+            $this->bs->btn("Button4") 
+        ]),
+     ]
+  ]
+]
 ```
 
 Simple panel, default
