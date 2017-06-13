@@ -2,13 +2,24 @@
 ```php
 bs::panel(array $options = [], string $content);
 ```
+
 # Magic contextual syntax
 ```php
 ["default", "primary", "success", "info", "warning", "danger"]
 ```
+
+Examples:
+```php
+$this->bs->panel_primary($options, $content);
+//Equivalent
+$this->bs->panel(["primary", /* other options */], $content);
+
+```
+
 # Options
 ```php
 $options = [
+  "primary", //contextual word
   "heading" => [
     "title" => "Title",
     "toolbar" => "...",
