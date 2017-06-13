@@ -1,4 +1,4 @@
-# icon Syntax
+# icon()
 ```php
 bs::icon(string $class, array $options = [], string $content = '')
 ```
@@ -9,9 +9,27 @@ Tags of this icons are:
 Icons | tag
 ------|-----
 Font Awesome | `i`
-Glyph Icons  | `span`
+Glyphicons  | `span`
 
-# icontext
+Examples
+```php
+$this->bs->icon("fa-file");
+```
+HTML
+```html
+<i class="fa fa-file" aria-hidden="true"></i>
+```
+Glyphicon example
+```php
+$this->bs->icon("glyphicon-search");
+```
+HTML
+```html
+<i class="glyphicon glyphicon-search" aria-hidden="true"></i>
+```
+
+
+# icontext()
 This function return text with icon
 ```php
 bs::icontext( string $content, string $class = "fa-star", array $options = [])
