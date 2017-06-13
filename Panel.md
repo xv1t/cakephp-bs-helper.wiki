@@ -1,6 +1,6 @@
 # Syntax
 ```php
-$this->bs->panel(array $options = [], string $content);
+bs::panel(array $options = [], string $content);
 ```
 # Magic contextual syntax
 ```php
