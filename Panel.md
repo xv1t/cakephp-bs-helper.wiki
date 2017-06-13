@@ -1,4 +1,18 @@
-# Panel
+# Syntax
+```php
+$this->bs->panel(array $options = [], string $content);
+```
+# Magic contextual syntax
+```php
+["default", "primary", "success", "info", "warning", "danger"]
+```
+# Options
+```php
+$options = [
+  "heading"
+];
+```
+
 Simple panel, default
 ```php
 echo $this->bs->panel([
