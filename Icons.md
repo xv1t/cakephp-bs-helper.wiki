@@ -8,8 +8,8 @@ Tags of this icons are:
 
 Icons | tag | identify class
 ------|-----|---------
-Font Awesome | `i` | `fa`
-Glyphicons  | `span` | `glyphicon`
+[Font Awesome](http://fontawesome.io/icons/) | `i` | `fa`
+[Glyphicons](http://getbootstrap.com/components/#glyphicons)  | `span` | `glyphicon`
 
 Examples
 ```php
