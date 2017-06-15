@@ -82,16 +82,16 @@ $elements = [
     //custom sizes for this cell, optional
     "lg" =>  5, //make class: col-lg-5
     "md" =>  3, //make class: col-md-3
-    "sm" =>  6, //make class: col-sm-3
-    "xs" => 12, //make class: col-xs-3
+    "sm" =>  6, //make class: col-sm-6
+    "xs" => 12, //make class: col-xs-12
 
     //reseting row, by this cell
     "clearfix" => [ "lg", "md" ], // custom list for any device    
 
     //offset for other device, optional
     "offset" => [  
-        "lg" => 2, //make class: col-lg-offset-3
-        "md" => 6, //make class: col-md-offset-3
+        "lg" => 2, //make class: col-lg-offset-2
+        "md" => 6, //make class: col-md-offset-6
         "sm" => 3, //make class: col-sm-offset-3
     ]
     
