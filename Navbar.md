@@ -1,4 +1,22 @@
-# navbar
+# Syntax
+```php
+ba::navbar(array $options = []);
+```
+# Options
+```php
+[
+  /* contextual words */
+  'header' => []
+  'collapse' => []
+]
+```
+## Contextual words
+All contextual words a suffox of classes `navbar-`. For example, if you write `default`, then to render `navbar` will be added class `navbar-default`
+
+Type | List           | Default
+-----|----------------|---------
+contextual | "default", "inverse", "fixed-bottom", "fixed-top", "static-top" | `default`
+
 [Documentation](http://getbootstrap.com/components/#navbar)
 ## Example
 ```php
