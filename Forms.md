@@ -1,6 +1,6 @@
 # Syntax
 ```php
-$this->bs->form($modelName, $options = array());
+bs::form(string $modelName, array $options = array());
 
 //example
 $this->bs->form("User", []);
