@@ -35,6 +35,8 @@ $tabs = [
 $options = [
   'nav' => [/*options for 'nav'*/],
   'content' => [/*options for tab-content*/],
+  'active_index' => 2, //active tab number in array
+  'active_tab' => 'Title 23', //set active tab by header
   /* options for main element*/
   'id' => 'tabElement',
 ];
