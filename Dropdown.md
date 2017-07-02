@@ -18,7 +18,7 @@ $this->bs->dropdown("Button1", [
   [
     'btn' => [/* button options*/], 
     'ul' => [/* options for ul */],
-    'tagName' => 'div', //default tag for wrap, for nav you can set to `ul`
+    'tagName' => 'div', //default tag for wrap, for nav you can set to `li`
   ]
 );
 ```
