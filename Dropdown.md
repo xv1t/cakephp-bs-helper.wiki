@@ -1,6 +1,11 @@
-# Syntax
+# Dropdown Syntax
 ```php
 bs::dropdown(string $title, array $items, array $options)
+```
+
+# Dropup
+```php
+bs::dropup(string $title, array $items, array $options)
 ```
 
 # Example
