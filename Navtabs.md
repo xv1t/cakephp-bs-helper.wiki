@@ -29,7 +29,7 @@ $tabs = [
   //tab three and ...
 ];
 ```
-# Dropdown tab
+## Dropdown tab
 ```php
 $tabs = [
   "Simple tab" => 'Simple content pane',
@@ -38,6 +38,18 @@ $tabs = [
     "items" => [
         "Menu item 1" => "content 1",
         "Menu item 2" => "content 2"
+     ]
+  ]
+];
+```
+## Hide tab
+Set a class of `li` add `hide`
+```php
+$tabs = [
+  "tab1" => "content1",
+  "tab2" => [
+    "li" => [
+      "class" => "hide"
      ]
   ]
 ];
