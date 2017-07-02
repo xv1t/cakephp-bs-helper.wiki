@@ -29,6 +29,19 @@ $tabs = [
   //tab three and ...
 ];
 ```
+# Dropdown tab
+```php
+$tabs = [
+  "Simple tab" => 'Simple content pane',
+  "Dropdown tab" => [
+    "dropdown" => true,
+    "items" => [
+        "Menu item 1" => "content 1",
+        "Menu item 2" => "content 2"
+     ]
+  ]
+];
+```
 
 # Options
 ```php
