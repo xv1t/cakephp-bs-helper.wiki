@@ -1,16 +1,16 @@
 # Dropdown Syntax
 ```php
-bs::dropdown(string $title, array $items, array $options)
+bs::btn_dropdown(string $title, array $items, array $options)
 ```
 
 # Dropup
 ```php
-bs::dropup(string $title, array $items, array $options)
+bs::btn_dropup(string $title, array $items, array $options)
 ```
 
 # Example
 ```php
-$this->bs->dropdown("Button1", [
+$this->bs->btn_dropdown("Button1", [
     "Menu item 1" => "http://www.net",
     "Menu item 2" => [
        'title' => 'Menu tem',
