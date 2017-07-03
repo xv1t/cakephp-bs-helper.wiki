@@ -1,3 +1,5 @@
+![](https://raw.githubusercontent.com/wiki/xv1t/cakephp-bs-helper/img/Bake-with-CakePHP2.png)
+
 # Bootstrap CSS Helper for CakePHP 2
 
 Tested Bootstrap CSS Version: [3.3.7](http://getbootstrap.com/)
