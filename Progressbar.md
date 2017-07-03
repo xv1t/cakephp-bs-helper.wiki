@@ -53,6 +53,15 @@ HTML
 ```
 # Stacked example
 ```php
+$this->bs->progress([
+  $this->bs->progressbar_success(35),
+  $this->bs->progressbar(20, ['warning', 'striped']),
+  $this->bs->progressbar_danger(10),
+], [
+  'id' => 'myProgress1'
+]);
+
+
 $this->bs->progressbar([
   [35, 'success'],
   [20, 'warning', 'striped'],
