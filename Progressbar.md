@@ -16,10 +16,10 @@ Color types
 Background types
 ```php
 [
-  'striped', 'animated'
+  'striped'
 ]
 ```
-Classes
+Classes for animate
 ```php
 [
   'active'
@@ -41,7 +41,7 @@ html
 ```
 Coloring
 ```php
-$this->bs->progressbar_danger_striped_animated(35)
+$this->bs->progressbar([[35, 'danger', 'striped', 'animated']])
 ```
 HTML
 ```html
@@ -51,20 +51,12 @@ HTML
   </div>
 </div>
 ```
-# Stacked example
+# Full stacked example
 ```php
-$this->bs->progress([
-  $this->bs->progressbar_success(35),
-  $this->bs->progressbar(20, ['warning', 'striped']),
-  $this->bs->progressbar_danger(10),
-], [
-  'id' => 'myProgress1'
-]);
 
-
-$this->bs->progress([
-  [35, 'success'],
-  [20, 'warning', 'striped'],
+$this->bs->progressbar([
+  [35, 'success', 'label' => '{{VALUE}}% of success'],
+  [20, 'warning', 'striped', 'active', 'label' => true],
   [10, 'danger']
 ]);
 ```
@@ -72,10 +64,10 @@ HTML
 ```html
 <div class="progress">
   <div class="progress-bar progress-bar-success" style="width: 35%">
-    <span class="sr-only">35% Complete (success)</span>
+    35% of success
   </div>
   <div class="progress-bar progress-bar-warning progress-bar-striped" style="width: 20%">
-    <span class="sr-only">20% Complete (warning)</span>
+    20%
   </div>
   <div class="progress-bar progress-bar-danger" style="width: 10%">
     <span class="sr-only">10% Complete (danger)</span>
