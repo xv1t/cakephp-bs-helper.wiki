@@ -62,7 +62,7 @@ $this->bs->progress([
 ]);
 
 
-$this->bs->progressbar([
+$this->bs->progress([
   [35, 'success'],
   [20, 'warning', 'striped'],
   [10, 'danger']
