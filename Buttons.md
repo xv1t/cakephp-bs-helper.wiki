@@ -1,8 +1,12 @@
 Understanding buttons: [http://getbootstrap.com/css/#buttons](http://getbootstrap.com/css/#buttons)
 # Contextual styles
 Coloring: `default`, `primary`, `success`, `info`, `warning`, `danger`, `link`
+![](https://raw.githubusercontent.com/wiki/xv1t/cakephp-bs-helper/img/btn_colors.png)
+
 
 Size: `lg`, `sm`, `xs`
+
+![](https://raw.githubusercontent.com/wiki/xv1t/cakephp-bs-helper/img/btn_sizes.png)
 
 Additional classes: `active`, `disabled`
 
