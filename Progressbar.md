@@ -56,8 +56,8 @@ HTML
 
 $this->bs->progressbar([
   [35, 'success', 'label' => '{{VALUE}}% of success'],
-  [20, 'warning', 'striped', 'active', 'label' => true],
-  [10, 'danger']
+  [20, 'warning', 'striped', 'active', 'label' => true, 'id' => 'warningBar'],
+  [10, 'danger', 'onclick' => 'alert(true)']
 ]);
 ```
 HTML
@@ -66,10 +66,10 @@ HTML
   <div class="progress-bar progress-bar-success" style="width: 35%">
     35% of success
   </div>
-  <div class="progress-bar progress-bar-warning progress-bar-striped" style="width: 20%">
+  <div id="warningBar" class="progress-bar progress-bar-warning progress-bar-striped" style="width: 20%">
     20%
   </div>
-  <div class="progress-bar progress-bar-danger" style="width: 10%">
+  <div class="progress-bar progress-bar-danger" onclick="alert(true)" style="width: 10%">
     <span class="sr-only">10% Complete (danger)</span>
   </div>
 </div>
