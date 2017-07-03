@@ -2,7 +2,7 @@ http://getbootstrap.com/components/#progress
 
 # Syntax
 ```php
-bs::progressbar()
+string bs::progressbar(integer|array value, array $options = []);
 ```
 
 # Contextual
@@ -48,6 +48,28 @@ HTML
 <div class="progress">
   <div class="progress-bar progress-bar-danger progress-bar-striped active" role="progressbar" aria-valuenow="45" aria-valuemin="0" aria-valuemax="100" style="width: 35%">
     <span class="sr-only">35% Complete</span>
+  </div>
+</div>
+```
+# Stacked example
+```php
+$this->bs->progressbar([
+  [35, 'success'],
+  [20, 'warning', 'striped'],
+  [10, 'danger']
+]);
+```
+HTML
+```html
+<div class="progress">
+  <div class="progress-bar progress-bar-success" style="width: 35%">
+    <span class="sr-only">35% Complete (success)</span>
+  </div>
+  <div class="progress-bar progress-bar-warning progress-bar-striped" style="width: 20%">
+    <span class="sr-only">20% Complete (warning)</span>
+  </div>
+  <div class="progress-bar progress-bar-danger" style="width: 10%">
+    <span class="sr-only">10% Complete (danger)</span>
   </div>
 </div>
 ```
