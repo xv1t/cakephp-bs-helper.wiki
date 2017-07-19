@@ -6,10 +6,10 @@ This method automaticaly identificate of collections: `glyphicons`, `font-awesom
 
 Tags of this icons are:
 
-Icons | tag | identify class
+Icons | tag | identify class word
 ------|-----|---------
-[Font Awesome](http://fontawesome.io/icons/) | `i` | `fa`
-[Glyphicons](http://getbootstrap.com/components/#glyphicons)  | `span` | `glyphicon`
+[Font Awesome](http://fontawesome.io/icons/) | `i` | `fa-`
+[Glyphicons](http://getbootstrap.com/components/#glyphicons)  | `span` | `glyphicon-`
 
 Examples
 ```php
