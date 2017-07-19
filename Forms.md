@@ -187,7 +187,7 @@ If the button not given, `bs::form()` generated standart submit button in the ta
 Or insert your custom HTML code for button
 ```php
 [
-  "btn" => $this->btn_submit_primary("Click me")
+  "btn" => $this->bs->btn_submit_primary("Click me")
 ]
 ```
 Or hide button from the `form`
@@ -200,9 +200,9 @@ Many buttons, put HTML code into array of string, or function generators
 ```php
 [
   "btn" => [
-    $this->btn_warning("Cancel"),
-    $this->btn_submit("Save"),
-    $this->btn("Close"),
+    $this->bs->btn_warning("Cancel"),
+    $this->bs->btn_submit("Save"),
+    $this->bs->btn("Close"),
   ]
 ]
 ```
