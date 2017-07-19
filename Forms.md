@@ -153,6 +153,20 @@ You can instead the fieldname type a full html code of the field, or any custom 
 ```
 If the tag's symbols `<` or `>` in the field string, then you code put in the `row` as is
 
+### Hidden fields
+Key `hidden` is a array of fields
+```php
+$this->bs->form("Model", [
+  'hidden' => [
+     'parent_id',
+     'stacked_object_id' => [
+       'data-field-type' => 'manual'
+     ]
+  ],
+  'fields' => [ /* Fields of model */ ]
+]);
+```
+
 ### Row options
 For the custom `row` options add a key `row` and options (column count) for the method `bs::row()`
 ```php
