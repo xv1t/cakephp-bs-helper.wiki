@@ -30,6 +30,7 @@ $tabs = [
 ];
 ```
 ## Dropdown tab
+Simple
 ```php
 $tabs = [
   "Simple tab" => 'Simple content pane',
@@ -42,6 +43,62 @@ $tabs = [
   ]
 ];
 ```
+Sample of dropdown tab with icons - use option key `icon`. For right icon use `right_icon` key
+```php
+echo $this->bs->navtabs([
+    $name => $this->element('Files/view/folder/info'),
+    'Действия' => [
+        'dropdown' => true,
+        'items' => [
+            "New folder" => [
+               'content' => $this->element('Files/view/folder/create_folder'),
+               'icon' => 'fa-folder-o fa-fw'
+            ],
+            "Upload" => [
+                'content' => $this->element('Files/view/folder/upload'),
+                'icon' => 'fa-upload fa-fw'
+            ],
+            'Download' => [
+                'icon' => 'fa-download fa-fw'
+            ],
+            'Delete' => [
+                'icon' => 'fa-trash fa-fw text-danger'
+            ],
+            'Edit' => [
+                'content' => $this->element('Files/form'),
+                'icon' => 'fa-edit fa-fw'
+        
+            ]
+        ]
+    ],
+]);
+```
+Full controls of dropdown items
+```php
+echo $this->bs->navtabs([
+   'Tab1' => 'content',
+   'Dropdown tab' => [
+      'dropdown' => true,
+      'items' => [
+         'Item1' => [
+           'content'  => 'content',
+           'icon' => 'fa-file',
+           'right_icon' => 'fa-folder',
+           'a' => [ //custom options for a
+             'onclick' => 'alert(true)'
+           ],
+           'li' => [ //full options li wrap
+             'class' => 'disabled'
+           ],
+           'pane' => [ //custom options for tag tabpane
+             'class' => 'pane-custom-class'
+           ]
+         ]
+      ]
+   ]
+]);
+```
+
 ## Hide tab
 Set a class of `li` add `hide`
 ```php
